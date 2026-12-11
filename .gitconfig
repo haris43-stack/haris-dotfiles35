@@ -1,0 +1,6 @@
+[user]
+	name = Haris Jensen
+	email = vinarisonmonmiln@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
